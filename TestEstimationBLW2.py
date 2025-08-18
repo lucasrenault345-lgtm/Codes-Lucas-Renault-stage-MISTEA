@@ -9,7 +9,7 @@ import matplotlib
 matplotlib.use("TkAgg")  # backend non interactif (pas de fenêtre GUI)
 import matplotlib.pyplot as plt
 
-from module-test-estimation import LW_model, dLW_dB, dLW_dLW2, Test_moindre_carre_non_lineaire_gradient_LW, Age, safedvd, safelog, safeexp
+from ModuleTestEstimation import LW_model, dLW_dB, dLW_dLW2, Test_moindre_carre_non_lineaire_gradient_LW, Age, safedvd, safelog, safeexp
 
 
 # Dans ce code, notre objectif est de vérifier s'il est possible d'estimer le paramètres B de croissance de la fonction de Gompertz qui modélise le poids des 
