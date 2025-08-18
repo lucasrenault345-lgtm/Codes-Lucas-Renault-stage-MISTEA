@@ -1,4 +1,4 @@
-# Ce code a été réalisé par Lucas Renault, dans le cadre d'un stage au sein de l'UMR MISTEA de l'institut INRAE de Montpellier
+# Ce code a été réalisé par Lucas Renault, dans le cadre d'un stage au sein de l'UMR MISTEA de l'institut INRAE de Montpellier à l'été 2025
 
 # Références : Frédéric Legrand, url --> https://www.f-legrand.fr/scidoc/docmml/numerique/optimisation/moindrecarre/moindrecarre.html
 
