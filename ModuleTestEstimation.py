@@ -86,7 +86,7 @@ def Test_moindre_carre_non_lineaire_gradient_LW(N, sigmas, LW2start, Bstart, B0,
         de_dLW2 = 0
         e = 0
         
-        print(B_, LW2_)         # Les valeurs de B_ et de LW2_ s'affichent au fur et à mesure des itérations.
+        print("B =", B_, "LW2 =", LW2_)         # Les valeurs de B_ et de LW2_ s'affichent au fur et à mesure des itérations.
 
         for i in range(N):                                                    # On créee une boucle qui calcule la fonction erreur ses dérivées partielles pour les paramètres de l'itération 
             ecart = Fake_results[i]-LW_model(LW1,LW2_,Age1,Age2,B_,p[i])      # en cours.
